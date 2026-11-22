@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+
+# generated output files, not source
+ioc_extractor/extracted_report.txt
+log_analyser/analysis_report.txt
+hash_cracker/hashed_users.txt
+nmap_automation/nmap_report.txt
+*.log.bak

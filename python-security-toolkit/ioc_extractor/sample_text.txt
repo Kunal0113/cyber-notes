@@ -1,0 +1,18 @@
+From: security-alerts@example.com
+Subject: Suspicious activity report - 15 Nov 2026
+
+Hi team,
+
+We saw repeated login attempts from 203.0.113.7 and 10.0.0.55 against our server 192.168.1.10.
+A phishing email pointed users to http://login-secure.example.net/verify?user=admin and
+https://www.example.org/reset-password. Please block these too: 198.51.100.23, 172.16.5.9.
+
+Analyst notes:
+- Malware download seen at http://malicious-site.test/payload.exe (hosted on 198.51.100.23)
+- Safe internal wiki: https://wiki.internal.local/security/policy
+- Duplicate sighting of 203.0.113.7 at 10:05:37 and again at 10:05:40
+- Invalid value in the log: 999.300.12.4 (not a real IP!)
+- Version number 3.11.2 is NOT an IP address.
+- Contact: soc-team@example.com or admin@example.org
+
+End of report.
